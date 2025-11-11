@@ -1,0 +1,13 @@
+Datetime (UTC),Country,Zone Name,Zone Id,Carbon Intensity gCO₂eq/kWh (direct),Carbon Intensity gCO₂eq/kWh (LCA),Low Carbon Percentage,Renewable Percentage,Data Source
+2021-01-01 00:00:00,South Africa,South Africa,ZA,656.59,712.67,15.63,11.58,eskom.co.za
+2021-02-01 00:00:00,South Africa,South Africa,ZA,655.25,712.81,15.47,11.81,eskom.co.za
+2021-03-01 00:00:00,South Africa,South Africa,ZA,669.62,728.38,13.38,9.72,eskom.co.za
+2021-04-01 00:00:00,South Africa,South Africa,ZA,684.61,741.45,12.29,8.65,eskom.co.za
+2021-05-01 00:00:00,South Africa,South Africa,ZA,680.29,737.89,12.49,9.01,eskom.co.za
+2021-06-01 00:00:00,South Africa,South Africa,ZA,672.66,729.30,13.79,9.22,eskom.co.za
+2021-07-01 00:00:00,South Africa,South Africa,ZA,655.34,709.25,16.50,9.72,eskom.co.za
+2021-08-01 00:00:00,South Africa,South Africa,ZA,654.63,708.35,16.46,9.56,eskom.co.za
+2021-09-01 00:00:00,South Africa,South Africa,ZA,644.41,697.35,17.87,11.02,eskom.co.za
+2021-10-01 00:00:00,South Africa,South Africa,ZA,634.67,691.10,18.08,11.32,eskom.co.za
+2021-11-01 00:00:00,South Africa,South Africa,ZA,631.18,686.45,18.70,11.33,eskom.co.za
+2021-12-01 00:00:00,South Africa,South Africa,ZA,618.92,671.88,20.70,13.03,eskom.co.za
